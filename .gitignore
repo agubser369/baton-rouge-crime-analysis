@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ==========================================
+# Baton Rouge Crime Analysis - Project Rules
+# ==========================================
+
+# macOS system files
+.DS_Store
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+Baton_Rouge_Police_Crime_Incidents_20260623.csv
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Personal project planning documents
+BRCA*.png
+BRCA*.docx
+
+# Microsoft Word temporary files
+~$*.docx
+
+# Python virtual environment
+.venv/
