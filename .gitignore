@@ -247,3 +247,5 @@ BRCA*.docx
 
 # Python virtual environment
 .venv/
+# Local VS Code workspace settings
+.vscode/
